@@ -1,0 +1,30 @@
+menu "Clippy mount"
+
+    config CLIPPY_MOUNT
+        bool "Clippy twist-lock mount (lock sensing, touch ring, wardrobe)"
+        default n
+        depends on CAPABILITIES_REGISTRY
+        help
+            Registers the "garment" device and the garment.* link commands.
+
+    config CLIPPY_HALL_GPIO
+        int "Hall switch output GPIO (DRV5032FA, open drain, low = locked)"
+        default 4
+        depends on CLIPPY_MOUNT
+
+    config CLIPPY_TOUCH
+        bool "Read the touch ring under the cap rim"
+        default y
+        depends on CLIPPY_MOUNT && SOC_TOUCH_SENSOR_SUPPORTED
+
+    config CLIPPY_TOUCH_CHANNEL
+        int "Touch channel for the ring (ESP32-S3: TOUCH5 = GPIO5)"
+        default 5
+        depends on CLIPPY_MOUNT
+
+    config CLIPPY_HAPTIC_GPIO
+        int "Coin motor GPIO (through an AO3400 low-side FET)"
+        default 7
+        depends on CLIPPY_MOUNT
+
+endmenu
