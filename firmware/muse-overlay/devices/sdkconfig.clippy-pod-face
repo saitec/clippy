@@ -1,0 +1,12 @@
+# Clippy Pod FACE: the LITE overlay plus a 1.07" round AMOLED and apps.
+# Load after sdkconfig.clippy-pod and the SDK's devices/sdkconfig.muse
+# (the full-UI profile) and devices/sdkconfig.muse-apps.
+# The CO5300 panel driver follows the Waveshare 1.75C board file (same
+# controller family); see firmware/INTEGRATION.md, step 4.
+# (c) 2026 the Clippy crew. Apache-2.0.
+
+CONFIG_MUSE_DEVICE_MODEL_ID="clippy-pod-face"
+CONFIG_MUSE_DEVICE_MODEL_NAME="Clippy Pod FACE"
+CONFIG_MUSE_AVATAR_FACE=y
+CONFIG_MUSE_WASM_APPS=y
+CONFIG_HOMEHUB_LED_BACKEND_NONE=y
