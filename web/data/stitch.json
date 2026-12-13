@@ -1,0 +1,21 @@
+{
+  "stitches": 1137,
+  "colour_stops": 1,
+  "colours": [
+    "Tangerine satin (Madeira Polyneon 1878)",
+    "Optic white (Madeira Polyneon 1801)"
+  ],
+  "size_mm": [
+    42.5,
+    43.2
+  ],
+  "thread_m": 2.45,
+  "thread_m_by_colour": [
+    1.86,
+    0.58
+  ],
+  "run_time_s": 88.0,
+  "cost_usd": 0.188,
+  "max_roundtrip_error_mm": 0.069,
+  "ticks": true
+}

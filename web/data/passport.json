@@ -1,0 +1,142 @@
+{
+ "wardrobe": [
+  {
+   "file": "away-jersey",
+   "qr": "CLP2:Q0wCAAEAAABT_AMABJYAWgoAAAAAAAABU3R1ZGlvIFNhbXBsZXxBd2F5IEtpdCAyNgAAAAAAAABjbGlwcHkud2Vhci9sYWIvYXdheTI2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKAcLT5PUGFAAAAAAAAAAAAghpDwAAAAA",
+   "decoded": {
+    "title": "Studio Sample|Away Kit 26",
+    "story": "clippy.wear/lab/away26",
+    "type": "shirt",
+    "brand_id": 1,
+    "collab_id": 0,
+    "sku_id": 261203,
+    "fabric_gsm": 150,
+    "made_yyww": 2650,
+    "serial": 0,
+    "drop_size": 0,
+    "care_code": 1,
+    "care": "Twist the pod off, plate out. Cold wash 30 C inside out, no tumble dry, cool iron.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "8a01c2d3e4f50614",
+    "plate_included": false,
+    "limited": false,
+    "collab": false
+   }
+  },
+  {
+   "file": "botanical-tee",
+   "qr": "CLP2:Q0wCAAEAAABQ_AMAAfAAWgoAAAAAAAABU3R1ZGlvIFNhbXBsZXxQYXJhZGlzZSBPdmVyc2l6ZWRjbGlwcHkud2Vhci9sYWIvcGFyYWRpc2UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKAcLT5PUGEQAAAAAAAAAAMRGIzAAAAAA",
+   "decoded": {
+    "title": "Studio Sample|Paradise Oversized",
+    "story": "clippy.wear/lab/paradise",
+    "type": "oversized tee",
+    "brand_id": 1,
+    "collab_id": 0,
+    "sku_id": 261200,
+    "fabric_gsm": 240,
+    "made_yyww": 2650,
+    "serial": 0,
+    "drop_size": 0,
+    "care_code": 1,
+    "care": "Twist the pod off, plate out. Cold wash 30 C inside out, no tumble dry, cool iron.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "8a01c2d3e4f50611",
+    "plate_included": false,
+    "limited": false,
+    "collab": false
+   }
+  },
+  {
+   "file": "brc-tee-0142",
+   "qr": "CLP2:Q0wCBREAAABo-gMAARgBWwqOAAAA9AEBQmx1b3JuZ3xSYWNpbmcgQ2x1YiBUZWUAAAAAAAAAAABjbGlwcHkud2Vhci9icmMvMDctMDE0MgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtTzocCwAAcQAAAAAAAAAAULBbzAAAAAA",
+   "decoded": {
+    "title": "Bluorng|Racing Club Tee",
+    "story": "clippy.wear/brc/07-0142",
+    "type": "oversized tee",
+    "brand_id": 17,
+    "collab_id": 0,
+    "sku_id": 260712,
+    "fabric_gsm": 280,
+    "made_yyww": 2651,
+    "serial": 142,
+    "drop_size": 500,
+    "care_code": 1,
+    "care": "Twist the pod off, plate out. Cold wash 30 C inside out, no tumble dry, cool iron.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "2d4f3a1c0b000071",
+    "plate_included": true,
+    "limited": true,
+    "collab": false
+   }
+  },
+  {
+   "file": "camo-hoodie",
+   "qr": "CLP2:Q0wCBAEAAABR_AMAAqQBWgpYAAAALAECU3R1ZGlvIFNhbXBsZXxUaWdlciBDYW1vIEhvb2RpZQBjbGlwcHkud2Vhci9sYWIvdGlnZXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKAcLT5PUGEgAAAAAAAAAA01L76wAAAAA",
+   "decoded": {
+    "title": "Studio Sample|Tiger Camo Hoodie",
+    "story": "clippy.wear/lab/tiger",
+    "type": "hoodie",
+    "brand_id": 1,
+    "collab_id": 0,
+    "sku_id": 261201,
+    "fabric_gsm": 420,
+    "made_yyww": 2650,
+    "serial": 88,
+    "drop_size": 300,
+    "care_code": 2,
+    "care": "Twist the pod off, plate out. Wash 40 C inside out, low tumble.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "8a01c2d3e4f50612",
+    "plate_included": false,
+    "limited": true,
+    "collab": false
+   }
+  },
+  {
+   "file": "glow-anorak",
+   "qr": "CLP2:Q0wCBAEAAABU_AMABW4AWgopAAAAyAADU3R1ZGlvIFNhbXBsZXxOaWdodGdhcmRlbiBBbm9yYWtjbGlwcHkud2Vhci9sYWIvbmlnaHRnYXJkZW4AAAAAAAAAAAAAAAAAAAAAAAAAAACKAcLT5PUGFQAAAAAAAAAA57kTrwAAAAA",
+   "decoded": {
+    "title": "Studio Sample|Nightgarden Anorak",
+    "story": "clippy.wear/lab/nightgarden",
+    "type": "jacket",
+    "brand_id": 1,
+    "collab_id": 0,
+    "sku_id": 261204,
+    "fabric_gsm": 110,
+    "made_yyww": 2650,
+    "serial": 41,
+    "drop_size": 200,
+    "care_code": 3,
+    "care": "Twist the pod off, plate out. Hand wash cold, dry flat.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "8a01c2d3e4f50615",
+    "plate_included": false,
+    "limited": true,
+    "collab": false
+   }
+  },
+  {
+   "file": "sashiko-jacket",
+   "qr": "CLP2:Q0wCBAEAAABS_AMABXwBWgoMAAAAPAADU3R1ZGlvIFNhbXBsZXxTYXNoaWtvIENob3JlIENvYXRjbGlwcHkud2Vhci9sYWIvc2FzaGlrbwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKAcLT5PUGEwAAAAAAAAAAGBtIgQAAAAA",
+   "decoded": {
+    "title": "Studio Sample|Sashiko Chore Coat",
+    "story": "clippy.wear/lab/sashiko",
+    "type": "jacket",
+    "brand_id": 1,
+    "collab_id": 0,
+    "sku_id": 261202,
+    "fabric_gsm": 380,
+    "made_yyww": 2650,
+    "serial": 12,
+    "drop_size": 60,
+    "care_code": 3,
+    "care": "Twist the pod off, plate out. Hand wash cold, dry flat.",
+    "auth_tag": "00000000000000000000000000000000",
+    "uid": "8a01c2d3e4f50613",
+    "plate_included": false,
+    "limited": true,
+    "collab": false
+   }
+  }
+ ]
+}

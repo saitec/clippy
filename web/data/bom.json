@@ -1,0 +1,583 @@
+{
+ "pod-lite": {
+  "landed_usd": 8.72,
+  "parts_ops": 7.38,
+  "contingency": 0.74,
+  "cert_amortised": 0.6,
+  "by_group": {
+   "compute": 2.97,
+   "ops": 1.05,
+   "power": 1.01,
+   "audio": 0.74,
+   "ui": 0.67,
+   "pcb": 0.43,
+   "mech": 0.28,
+   "back plate": 0.18,
+   "rf": 0.05
+  },
+  "lines": [
+   {
+    "group": "compute",
+    "part": "ESP32-S3R8",
+    "spec": "Dual-core LX7 240 MHz; Wi-Fi 4 + BLE 5; 8 MB octal PSRAM in package",
+    "qty": 1.0,
+    "unit_usd_10k": 2.35,
+    "line_usd": 2.35
+   },
+   {
+    "group": "compute",
+    "part": "W25Q128JV",
+    "spec": "16 MB QSPI flash (Muse 16 MB partition table: apps + files + OTA)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.55,
+    "line_usd": 0.55
+   },
+   {
+    "group": "compute",
+    "part": "40 MHz crystal",
+    "spec": "3225 SMD",
+    "qty": 1.0,
+    "unit_usd_10k": 0.07,
+    "line_usd": 0.07
+   },
+   {
+    "group": "rf",
+    "part": "PCB antenna + pi match",
+    "spec": "Inverted-F printed on top layer with 0402 match",
+    "qty": 1.0,
+    "unit_usd_10k": 0.05,
+    "line_usd": 0.05
+   },
+   {
+    "group": "audio",
+    "part": "ES8311",
+    "spec": "Mono codec (same codec family Muse already drives on SmartRing-Plus)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.32,
+    "line_usd": 0.32
+   },
+   {
+    "group": "audio",
+    "part": "Analog MEMS mic",
+    "spec": "-38 dBV, 65 dB SNR, bottom port",
+    "qty": 1.0,
+    "unit_usd_10k": 0.12,
+    "line_usd": 0.12
+   },
+   {
+    "group": "audio",
+    "part": "NS4150B",
+    "spec": "3 W mono class-D amp",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   },
+   {
+    "group": "audio",
+    "part": "Micro speaker",
+    "spec": "8 mm 1 W 8 ohm",
+    "qty": 1.0,
+    "unit_usd_10k": 0.22,
+    "line_usd": 0.22
+   },
+   {
+    "group": "ui",
+    "part": "SK6805-EC15",
+    "spec": "1.5 mm addressable RGB LEDs on the light-pipe ring",
+    "qty": 12.0,
+    "unit_usd_10k": 0.025,
+    "line_usd": 0.3
+   },
+   {
+    "group": "ui",
+    "part": "Tactile switch",
+    "spec": "0.3 mm travel under the floating top cap (push-to-talk)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.03,
+    "line_usd": 0.03
+   },
+   {
+    "group": "ui",
+    "part": "ERM coin motor",
+    "spec": "8 mm haptic",
+    "qty": 1.0,
+    "unit_usd_10k": 0.2,
+    "line_usd": 0.2
+   },
+   {
+    "group": "ui",
+    "part": "AO3400 + 1N4148",
+    "spec": "Low-side FET and flyback diode for the coin motor (GPIO7)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.02,
+    "line_usd": 0.02
+   },
+   {
+    "group": "ui",
+    "part": "DRV5032FA",
+    "spec": "Omnipolar Hall switch: knows when the pod is locked onto its back plate",
+    "qty": 1.0,
+    "unit_usd_10k": 0.12,
+    "line_usd": 0.12
+   },
+   {
+    "group": "power",
+    "part": "TP4054 + ME6211",
+    "spec": "Li-ion charger 300 mA + 3.3 V LDO",
+    "qty": 1.0,
+    "unit_usd_10k": 0.1,
+    "line_usd": 0.1
+   },
+   {
+    "group": "power",
+    "part": "USB-C receptacle",
+    "spec": "16-pin mid-mount (charge + native USB flash)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.06,
+    "line_usd": 0.06
+   },
+   {
+    "group": "power",
+    "part": "Round Li-po cell",
+    "spec": "\u00d828 x 3.2 mm 120 mAh with PCM",
+    "qty": 1.0,
+    "unit_usd_10k": 0.85,
+    "line_usd": 0.85
+   },
+   {
+    "group": "pcb",
+    "part": "Passives",
+    "spec": "~60 x 0402",
+    "qty": 1.0,
+    "unit_usd_10k": 0.15,
+    "line_usd": 0.15
+   },
+   {
+    "group": "pcb",
+    "part": "PCB",
+    "spec": "\u00d830 mm 4-layer FR4 ENIG 0.8 mm",
+    "qty": 1.0,
+    "unit_usd_10k": 0.28,
+    "line_usd": 0.28
+   },
+   {
+    "group": "mech",
+    "part": "Top cap",
+    "spec": "Frosted PC injection moulded with light pipe",
+    "qty": 1.0,
+    "unit_usd_10k": 0.12,
+    "line_usd": 0.12
+   },
+   {
+    "group": "mech",
+    "part": "Bottom shell + bayonet cup",
+    "spec": "PC-ABS shell with an insert-moulded POM helical bayonet cup",
+    "qty": 1.0,
+    "unit_usd_10k": 0.16,
+    "line_usd": 0.16
+   },
+   {
+    "group": "ops",
+    "part": "SMT + final assembly + test + flash",
+    "spec": "Includes Muse SDK token-free factory image",
+    "qty": 1.0,
+    "unit_usd_10k": 0.9,
+    "line_usd": 0.9
+   },
+   {
+    "group": "ops",
+    "part": "Packaging",
+    "spec": "Recycled kraft sleeve",
+    "qty": 1.0,
+    "unit_usd_10k": 0.15,
+    "line_usd": 0.15
+   }
+  ]
+ },
+ "pod-face": {
+  "landed_usd": 13.61,
+  "parts_ops": 11.83,
+  "contingency": 1.18,
+  "cert_amortised": 0.6,
+  "by_group": {
+   "display": 4.2,
+   "ops": 0.2,
+   "mech": 0.05
+  },
+  "lines": [
+   {
+    "group": "display",
+    "part": "1.07in round AMOLED",
+    "spec": "240 x 240 CO5300 QSPI",
+    "qty": 1.0,
+    "unit_usd_10k": 4.2,
+    "line_usd": 4.2
+   },
+   {
+    "group": "mech",
+    "part": "Clear window cap upcharge",
+    "spec": "Optically clear centre instead of frosted",
+    "qty": 1.0,
+    "unit_usd_10k": 0.05,
+    "line_usd": 0.05
+   },
+   {
+    "group": "ops",
+    "part": "Display bonding + extra test",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.2,
+    "line_usd": 0.2
+   }
+  ]
+ },
+ "back-plate": {
+  "landed_usd": 0.2,
+  "parts_ops": 0.18,
+  "contingency": 0.02,
+  "cert_amortised": 0.0,
+  "by_group": {
+   "mech": 0.14,
+   "ops": 0.04
+  },
+  "lines": [
+   {
+    "group": "mech",
+    "part": "Glass-filled nylon core",
+    "spec": "\u00d836 x 1.2 mm disc + \u00d820 boss with three 3 mm lugs",
+    "qty": 1.0,
+    "unit_usd_10k": 0.05,
+    "line_usd": 0.05
+   },
+   {
+    "group": "mech",
+    "part": "TPU 85A overmould",
+    "spec": "Skin-side face and lug caps (grips the fabric; soft on the body)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.06,
+    "line_usd": 0.06
+   },
+   {
+    "group": "mech",
+    "part": "N52 disc magnet",
+    "spec": "\u00d86 x 1.5 mm nickel plated; tells the Hall sensor it's locked",
+    "qty": 1.0,
+    "unit_usd_10k": 0.03,
+    "line_usd": 0.03
+   },
+   {
+    "group": "ops",
+    "part": "Moulding + magnet insert + QA",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.04,
+    "line_usd": 0.04
+   }
+  ]
+ },
+ "pod-ink": {
+  "landed_usd": 3.67,
+  "parts_ops": 2.79,
+  "contingency": 0.28,
+  "cert_amortised": 0.6,
+  "by_group": {
+   "display": 0.99,
+   "ops": 0.55,
+   "compute": 0.38,
+   "mech": 0.24,
+   "back plate": 0.18,
+   "pcb": 0.16,
+   "ui": 0.15,
+   "power": 0.12,
+   "rf": 0.02
+  },
+  "lines": [
+   {
+    "group": "compute",
+    "part": "CH592F",
+    "spec": "RISC-V BLE 5.4 SoC, 448 KB flash, coin-cell capable (no Muse on board: the phone's assistant writes the face)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.3,
+    "line_usd": 0.3
+   },
+   {
+    "group": "compute",
+    "part": "32 MHz + 32.768 kHz crystals",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   },
+   {
+    "group": "rf",
+    "part": "PCB antenna",
+    "spec": "Printed meander on the board rim",
+    "qty": 1.0,
+    "unit_usd_10k": 0.02,
+    "line_usd": 0.02
+   },
+   {
+    "group": "display",
+    "part": "1.02in e-paper",
+    "spec": "128 x 80 black/white SPI panel behind a round window; holds the image with zero power",
+    "qty": 1.0,
+    "unit_usd_10k": 0.95,
+    "line_usd": 0.95
+   },
+   {
+    "group": "display",
+    "part": "FPC connector",
+    "spec": "0.5 mm 24-pin",
+    "qty": 1.0,
+    "unit_usd_10k": 0.04,
+    "line_usd": 0.04
+   },
+   {
+    "group": "power",
+    "part": "CR2032 + holder",
+    "spec": "Replaceable coin cell (~1 year at 4 refreshes a day)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.12,
+    "line_usd": 0.12
+   },
+   {
+    "group": "ui",
+    "part": "DRV5032FA",
+    "spec": "Same Hall lock sensor as the voice pods",
+    "qty": 1.0,
+    "unit_usd_10k": 0.12,
+    "line_usd": 0.12
+   },
+   {
+    "group": "ui",
+    "part": "Tactile switch",
+    "spec": "Press the cap: next view (title / drop number / care)",
+    "qty": 1.0,
+    "unit_usd_10k": 0.03,
+    "line_usd": 0.03
+   },
+   {
+    "group": "pcb",
+    "part": "Passives",
+    "spec": "~20 x 0402",
+    "qty": 1.0,
+    "unit_usd_10k": 0.06,
+    "line_usd": 0.06
+   },
+   {
+    "group": "pcb",
+    "part": "PCB",
+    "spec": "\u00d830 mm 2-layer FR4 HASL 0.8 mm",
+    "qty": 1.0,
+    "unit_usd_10k": 0.1,
+    "line_usd": 0.1
+   },
+   {
+    "group": "mech",
+    "part": "Bottom shell + bayonet cup",
+    "spec": "Same two-shot shell as the voice pods",
+    "qty": 1.0,
+    "unit_usd_10k": 0.16,
+    "line_usd": 0.16
+   },
+   {
+    "group": "mech",
+    "part": "Window cap",
+    "spec": "Matte PC cap with a clear round window",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   },
+   {
+    "group": "ops",
+    "part": "SMT + assembly + test + flash",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.45,
+    "line_usd": 0.45
+   },
+   {
+    "group": "ops",
+    "part": "Packaging",
+    "spec": "Kraft sleeve",
+    "qty": 1.0,
+    "unit_usd_10k": 0.1,
+    "line_usd": 0.1
+   }
+  ]
+ },
+ "pod-tap": {
+  "landed_usd": 2.63,
+  "parts_ops": 2.39,
+  "contingency": 0.24,
+  "cert_amortised": 0.0,
+  "by_group": {
+   "display": 0.99,
+   "nfc": 0.41,
+   "ops": 0.38,
+   "mech": 0.24,
+   "back plate": 0.18,
+   "pcb": 0.11,
+   "compute": 0.06,
+   "power": 0.02
+  },
+  "lines": [
+   {
+    "group": "nfc",
+    "part": "ST25DV04KC",
+    "spec": "NFC tag with energy harvesting: the phone's tap powers the whole refresh",
+    "qty": 1.0,
+    "unit_usd_10k": 0.38,
+    "line_usd": 0.38
+   },
+   {
+    "group": "compute",
+    "part": "PY32F002A",
+    "spec": "Cortex-M0+ 24 MHz; drives the panel from harvested power",
+    "qty": 1.0,
+    "unit_usd_10k": 0.06,
+    "line_usd": 0.06
+   },
+   {
+    "group": "nfc",
+    "part": "NFC coil",
+    "spec": "Printed spiral around the board rim + tuning cap",
+    "qty": 1.0,
+    "unit_usd_10k": 0.03,
+    "line_usd": 0.03
+   },
+   {
+    "group": "display",
+    "part": "1.02in e-paper",
+    "spec": "Same panel as pod-ink",
+    "qty": 1.0,
+    "unit_usd_10k": 0.95,
+    "line_usd": 0.95
+   },
+   {
+    "group": "display",
+    "part": "FPC connector",
+    "spec": "0.5 mm 24-pin",
+    "qty": 1.0,
+    "unit_usd_10k": 0.04,
+    "line_usd": 0.04
+   },
+   {
+    "group": "power",
+    "part": "Storage cap",
+    "spec": "47 uF to ride through one refresh",
+    "qty": 1.0,
+    "unit_usd_10k": 0.02,
+    "line_usd": 0.02
+   },
+   {
+    "group": "pcb",
+    "part": "Passives",
+    "spec": "~10 x 0402",
+    "qty": 1.0,
+    "unit_usd_10k": 0.03,
+    "line_usd": 0.03
+   },
+   {
+    "group": "pcb",
+    "part": "PCB",
+    "spec": "\u00d830 mm 2-layer FR4 0.6 mm",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   },
+   {
+    "group": "mech",
+    "part": "Bottom shell + bayonet cup",
+    "spec": "Same two-shot shell",
+    "qty": 1.0,
+    "unit_usd_10k": 0.16,
+    "line_usd": 0.16
+   },
+   {
+    "group": "mech",
+    "part": "Window cap",
+    "spec": "Matte PC cap with a clear round window",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   },
+   {
+    "group": "ops",
+    "part": "SMT + assembly + test",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.3,
+    "line_usd": 0.3
+   },
+   {
+    "group": "ops",
+    "part": "Packaging",
+    "spec": "Kraft sleeve",
+    "qty": 1.0,
+    "unit_usd_10k": 0.08,
+    "line_usd": 0.08
+   }
+  ]
+ },
+ "pod-dot": {
+  "landed_usd": 0.59,
+  "parts_ops": 0.54,
+  "contingency": 0.05,
+  "cert_amortised": 0.0,
+  "by_group": {
+   "mech": 0.2,
+   "back plate": 0.18,
+   "ops": 0.11,
+   "nfc": 0.05
+  },
+  "lines": [
+   {
+    "group": "nfc",
+    "part": "NTAG213 inlay",
+    "spec": "Passive NFC tag, 144 B: a tap opens the wearer's wardrobe link",
+    "qty": 1.0,
+    "unit_usd_10k": 0.05,
+    "line_usd": 0.05
+   },
+   {
+    "group": "mech",
+    "part": "Bottom shell + bayonet cup",
+    "spec": "Same two-shot shell",
+    "qty": 1.0,
+    "unit_usd_10k": 0.16,
+    "line_usd": 0.16
+   },
+   {
+    "group": "mech",
+    "part": "Solid cap",
+    "spec": "Pad-printed or blank colour cap",
+    "qty": 1.0,
+    "unit_usd_10k": 0.04,
+    "line_usd": 0.04
+   },
+   {
+    "group": "ops",
+    "part": "Assembly + encode + test",
+    "spec": "",
+    "qty": 1.0,
+    "unit_usd_10k": 0.06,
+    "line_usd": 0.06
+   },
+   {
+    "group": "ops",
+    "part": "Packaging",
+    "spec": "Kraft sleeve",
+    "qty": 1.0,
+    "unit_usd_10k": 0.05,
+    "line_usd": 0.05
+   }
+  ]
+ },
+ "_assumptions": {
+  "volume": "10k units, India/Shenzhen EMS, Dec 2026 distributor pricing",
+  "yield_contingency": 0.1,
+  "certification_usd": 60000.0,
+  "certification_units": 100000
+ }
+}

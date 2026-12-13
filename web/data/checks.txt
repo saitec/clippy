@@ -1,0 +1,36 @@
+ok   bayonet_cup ends (3.8) before battery starts (4.0)
+ok   battery ends (7.2) before pcb starts (7.4)
+ok   pcb ends (8.2) before components starts (8.2)
+ok   display ends (10.0) before top_cap starts (10.0)
+ok   stack top 11.4 == pod height 11.4
+ok   bayonet_cup Ø30.8 fits inside the Ø32.0 shell
+ok   battery Ø28.0 fits inside the Ø32.0 shell
+ok   pcb Ø30.0 fits inside the Ø32.0 shell
+ok   components Ø28.0 fits inside the Ø32.0 shell
+ok   display Ø29.4 fits inside the Ø32.0 shell
+ok   cup layer reaches the 3.8 mm cup ceiling
+ok   undercut leaves a 1 mm cup wall
+ok   boss r10.0 + thickest fabric 1.0 clears the ledge r11.6 by 0.2
+ok   lug r12.6 + 1.0 fabric fits the undercut r14.4
+ok   lug overlaps the ledge by 1.15 mm with the thinnest fabric (>= 0.8)
+ok   lug 3.0 + 2 x 1.0 fabric enters the 7.0 mm slot
+ok   slot 35° + twist 65° fit between 3 lugs (120°)
+ok   25° lead-in puts the whole lug (25° with fabric) under the ledge before the ramp
+ok   lead-in + ramp = total twist
+ok   back plate is at least as wide as the pod, so the pinch load spreads
+     fabric (compressed)         lock angle
+ok     silk shirt               0.15 mm  -> locks at 64.0° of turn (39.0° up the ramp)
+ok     silk shirt               lug + fabric top 3.65 under the 3.8 ceiling
+ok     180 gsm tee              0.45 mm  -> locks at 52.0° of turn (27.0° up the ramp)
+ok     180 gsm tee              lug + fabric top 3.65 under the 3.8 ceiling
+ok     280 gsm heavy tee        0.70 mm  -> locks at 42.0° of turn (17.0° up the ramp)
+ok     280 gsm heavy tee        lug + fabric top 3.65 under the 3.8 ceiling
+ok     mohair knit              0.90 mm  -> locks at 34.0° of turn ( 9.0° up the ramp)
+ok     mohair knit              lug + fabric top 3.65 under the 3.8 ceiling
+ok     brushed fleece hoodie    1.00 mm  -> locks at 30.0° of turn ( 5.0° up the ramp)
+ok     brushed fleece hoodie    lug + fabric top 3.65 under the 3.8 ceiling
+ok   Hall sees 59 mT at 3.90 mm with 0.15 mm fabric (>= 5 x the 3.1 mT threshold)
+ok   Hall sees 41 mT at 4.75 mm with 1.0 mm fabric (>= 5 x the 3.1 mT threshold)
+ok   and only 2.38 mT once the pod is 15 mm away (reads undocked)
+
+all checks pass

@@ -1,0 +1,42 @@
+{
+ "overlay": {
+  "path": "firmware/muse-overlay/devices/sdkconfig.clippy-pod",
+  "lines": 58
+ },
+ "mount": {
+  "path": "firmware/components/clippy_mount/mount.c",
+  "lines": 365
+ },
+ "commands": {
+  "path": "firmware/components/clippy_mount/muse_command.c",
+  "lines": 152
+ },
+ "passport": {
+  "path": "firmware/components/clippy_mount/passport.c",
+  "lines": 140
+ },
+ "app": {
+  "path": "firmware/apps/garment.c",
+  "lines": 206
+ },
+ "guide": {
+  "path": "firmware/muse-overlay/devices/guides/clippy.md",
+  "lines": 30
+ },
+ "mcp": {
+  "path": "tools/clippy_mcp.py",
+  "lines": 187
+ },
+ "tool": {
+  "path": "tools/passport.py",
+  "lines": 202
+ },
+ "checks": {
+  "path": "tools/check_dims.py",
+  "lines": 85
+ },
+ "dst": {
+  "path": "embroidery/landing_mark.py",
+  "lines": 309
+ }
+}
