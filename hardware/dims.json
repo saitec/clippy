@@ -1,0 +1,151 @@
+{
+  "_note": "Clippy mechanical source of truth, millimetres. Read by web/js/model.js (Three.js) and tools/check_dims.py. The garment gets nothing: the pod twists onto a back plate through the intact fabric. Pod stack layers are bottom-up [z_from, z_to].",
+  "version": "0.5.0",
+  "pod": {
+    "diameter": 34.0,
+    "height": 11.4,
+    "edge_fillet": 1.6,
+    "wall": 1.0,
+    "stack": [
+      {
+        "id": "bayonet_cup",
+        "z": [
+          0.0,
+          3.8
+        ],
+        "od": 30.8,
+        "what": "Moulded POM bayonet cup in the shell floor: helical ramp ledge (\u00d823.2), three 9 mm entry slots, \u00d828.8 undercut, ratchet teeth every 5\u00b0"
+      },
+      {
+        "id": "battery",
+        "z": [
+          4.0,
+          7.2
+        ],
+        "d": 28.0,
+        "what": "Round Li-po 120 mAh, 3.2 mm, aluminium-laminate pouch (non-magnetic, so the Hall sensor reads through it)"
+      },
+      {
+        "id": "pcb",
+        "z": [
+          7.4,
+          8.2
+        ],
+        "d": 30.0,
+        "what": "4-layer FR4 0.8 mm: ESP32-S3R8, flash, ES8311, amp, charger; Hall sensor on the underside"
+      },
+      {
+        "id": "components",
+        "z": [
+          8.2,
+          9.0
+        ],
+        "d": 28.0,
+        "what": "Top-side parts, tallest is the 0.85 mm QFN"
+      },
+      {
+        "id": "display",
+        "z": [
+          8.9,
+          10.0
+        ],
+        "d": 29.4,
+        "what": "1.07in round AMOLED (FACE) or LED light-guide disc (LITE)"
+      },
+      {
+        "id": "top_cap",
+        "z": [
+          10.0,
+          11.4
+        ],
+        "d": 34.0,
+        "what": "PC cap 1.4 mm: clear window (FACE) or frosted (LITE). Press = talk; the rim is the touch ring"
+      }
+    ],
+    "bayonet": {
+      "ledge_radius": 11.6,
+      "ramp_start_z": 0.6,
+      "ramp_lift": 2.0,
+      "twist_deg": 65,
+      "undercut_radius": 14.4,
+      "cup_ceiling_z": 3.8,
+      "entry_slot_width": 7.0,
+      "lugs": 3,
+      "ratchet_pitch_deg": 5,
+      "what": "Flat 25\u00b0 lead-in until the lug is fully under the ledge, then a 40\u00b0 helical ramp: the lug rides up until the fabric is pinched, so one cup fits silk to fleece",
+      "lead_in_deg": 25,
+      "ramp_deg": 40
+    },
+    "light_pipe": {
+      "r_inner": 15.3,
+      "r_outer": 16.3
+    },
+    "touch_ring": {
+      "r_inner": 14.6,
+      "r_outer": 16.0,
+      "what": "Copper ring on the PCB top under the cap rim, TOUCH5"
+    },
+    "hall": {
+      "part": "DRV5032FA",
+      "threshold_mT": 3.1,
+      "what": "Omnipolar Hall switch: sees the back plate's magnet only when locked"
+    },
+    "display": {
+      "type": "1.07in round AMOLED, CO5300, QSPI",
+      "active_diameter": 27.2,
+      "resolution_px": 240
+    },
+    "battery": {
+      "capacity_mah": 120,
+      "nominal_v": 3.7
+    },
+    "usb_c": {
+      "type": "16-pin mid-mount",
+      "z_center": 5.6,
+      "angle_deg": 270
+    },
+    "materials": {
+      "top_cap": "PC (Makrolon 2405)",
+      "shell": "PC-ABS with POM bayonet insert; PA12 MJF for prototypes"
+    }
+  },
+  "back_plate": {
+    "diameter": 36.0,
+    "disc_thickness": 1.2,
+    "boss_radius": 10.0,
+    "boss_height": 3.65,
+    "lug_outer_radius": 12.6,
+    "lug_width": 3.0,
+    "lug_thickness": 0.8,
+    "magnet": {
+      "d": 6.0,
+      "t": 1.5,
+      "grade": "N52, nickel plated, sealed in the boss"
+    },
+    "material": "Glass-filled nylon core, TPU 85A overmould on the face that meets skin and on the lugs",
+    "edge": "1.2 mm radius all round: it sits against the body"
+  },
+  "fabric": {
+    "_note": "thickness under the 15 N clamp, compressed",
+    "min_thickness": 0.15,
+    "max_thickness": 1.0,
+    "examples": {
+      "silk shirt": 0.15,
+      "180 gsm tee": 0.45,
+      "280 gsm heavy tee": 0.7,
+      "mohair knit": 0.9,
+      "brushed fleece hoodie": 1.0
+    }
+  },
+  "placement": {
+    "left_chest": {
+      "from_hps_down": 180,
+      "from_cf_left": 95
+    },
+    "pocket": "on a patch pocket the back plate goes inside the pocket"
+  },
+  "clamp": {
+    "pull_off_target_n": 15.0,
+    "twist_off_torque_target_ncm": 6.0
+  }
+}
