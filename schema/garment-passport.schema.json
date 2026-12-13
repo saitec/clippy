@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clippy.wear/schema/garment-passport-v2.json",
+  "title": "Clippy garment passport v2 (decoded)",
+  "description": "What tools/passport.py decode, the pod's garment.passport and the MCP server's get_garment return. The 128-byte binary layout is in firmware/components/clippy_mount/passport.c.",
+  "type": "object",
+  "required": [
+    "uid",
+    "title",
+    "type",
+    "fabric_gsm",
+    "made_yyww",
+    "serial",
+    "drop_size",
+    "care_code",
+    "story"
+  ],
+  "properties": {
+    "uid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$",
+      "description": "Random per piece; the wardrobe key"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 32,
+      "description": "Brand|Piece name (UTF-8, at most 32 bytes)"
+    },
+    "type": {
+      "enum": [
+        "tee",
+        "oversized tee",
+        "hoodie",
+        "sweatshirt",
+        "shirt",
+        "jacket",
+        "garment"
+      ]
+    },
+    "brand_id": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "collab_id": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "sku_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "fabric_gsm": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "made_yyww": {
+      "type": "integer",
+      "description": "2651 = 2026 week 51"
+    },
+    "serial": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "drop_size": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "0 = open run"
+    },
+    "care_code": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 255
+    },
+    "care": {
+      "type": "string"
+    },
+    "story": {
+      "type": "string",
+      "maxLength": 32
+    },
+    "auth_tag": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$",
+      "description": "HMAC-SHA256(brand_key, bytes 0..87 || uid)[:16]; all zero when unsigned. Checked by the brand, never by the pod."
+    },
+    "plate_included": {
+      "type": "boolean"
+    },
+    "limited": {
+      "type": "boolean"
+    },
+    "collab": {
+      "type": "boolean"
+    },
+    "wearing": {
+      "type": "boolean",
+      "description": "MCP server only"
+    },
+    "locked": {
+      "type": "boolean",
+      "description": "Pod only: twisted onto a back plate right now"
+    }
+  }
+}
