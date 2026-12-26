@@ -2,7 +2,7 @@
 
 ![Clippy page: the twist dial, the five-pod lineup and the NFC e-ink tap](media/clippy-demo.gif)
 
-Live page: https://saitec.github.io/clippy/web/
+**Hosted version:** https://saitec.github.io/clippy/
 
 
 **Twist it onto any shirt.** A 34 mm voice pod that locks onto clothes people
