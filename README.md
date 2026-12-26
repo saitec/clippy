@@ -108,3 +108,5 @@ Licences are in [LICENSE.md](LICENSE.md), and they're relaxed.
 1. **A first brand.** A draft note to Bluorng is in `docs/outreach/bluorng.md`. It hasn't been sent.
 2. **Hardware.** Print plates, build EVT pods, flash the component.
 3. **Real budget.** Replace the drafted split in `docs/RESEARCH_PLAN.md` with quotes.
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
